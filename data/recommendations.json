@@ -1,121 +1,128 @@
 [
   {
+    "initials": "Jo",
+    "name": "Joshua Ofori Otchere",
+    "role": "Director Software Engineering · Precisely",
+    "meta": "Oct 2026",
+    "quote": "I had the pleasure of working with Amogh for 2 years, and he is one of the strongest AI researchers and builders I’ve worked with. Amogh has a rare mix of research depth and practical execution. He doesn’t just read the papers; he turns ideas into working prototypes and proofs of concept quickly, and he knows how to test whether an idea holds up before the team commits serious time to it. That ability to validate early saved us from dead ends and helped us focus on what was worth building. He is curious, rigorous, and generous with what he knows. He explains complex AI concepts clearly, which made it easier for engineers, product teams, and stakeholders to make good decisions. Whenever we needed someone to explore an unfamiliar problem and come back with evidence rather than opinions, Amogh was the person we turned to. Any team looking for someone who can move from research to a working prototype to a validated result would be lucky to have him. I’d gladly work with him again."
+  },
+  {
+    "initials": "Mi",
+    "name": "Mitika Sandha",
+    "role": "Sr Software Engineer II · Precisely",
+    "meta": "Sep 2026",
+    "quote": "I had the opportunity to work with Amogh Babu, and I was impressed by his strong engineering fundamentals, technical ownership, and ability to turn complex requirements into practical, production-ready solutions. Amogh has demonstrated hands-on experience across software development, API and service integration, system design, testing, debugging, and observability, along with a strong understanding of modern AI-assisted development. His work with LLM-based applications, prompt engineering, POCs, model integration, and evolving AI ecosystems reflects his ability to learn quickly and work effectively in emerging technology areas. He approaches engineering problems methodically, with a strong focus on code quality, maintainability, scalability, reliability, and performance. His exposure to practices such as Spec-Driven Development, Agent-Driven Development, OpenTelemetry, and Datadog further demonstrates his interest in building robust systems rather than just functional prototypes. Amogh is also a collaborative engineer who communicates well with cross-functional teams and takes ownership of deliverables from requirements through implementation and release. He is proactive, technically curious, and consistently willing to take on challenging problems. I would confidently recommend Amogh Babu to any engineering organization looking for a capable software developer with strong technical fundamentals, an ownership mindset, and a genuine interest in modern AI and software engineering."
+  },
+  {
+    "initials": "Kl",
+    "name": "Klaudia Bargieła",
+    "role": "Project Manager / Scrum Master · Precisely | Trust in Data",
+    "meta": "Sep 2026",
+    "quote": "I had the pleasure of working with Amogh while supporting the Foundation AI team as a Scrum Master, and it has been a truly rewarding experience. Amogh is not only a highly skilled engineer but also someone who consistently contributes to a positive and collaborative team environment. Throughout our time working together, he demonstrated a strong sense of ownership, reliability, and professionalism. No matter how complex the challenge, Amogh approaches his work with a calm, thoughtful mindset and a genuine commitment to finding the best solution. What I appreciate most about Amogh is his willingness to support others and share his knowledge. He is approachable, always ready to help teammates, and someone people naturally turn to for guidance. His ability to collaborate effectively across the team, combined with his positive attitude, has made a meaningful impact on both our delivery and team culture. From a Scrum Master's perspective, Amogh embodies many of the qualities that help teams thrive. He actively participates in discussions, embraces continuous improvement, communicates openly, and consistently follows through on his commitments. He is someone I could always count on, not only to deliver high-quality work but also to contribute to the success of the team as a whole. It has been a privilege to work alongside Amogh in the Foundation AI team. I am grateful for the opportunity to have supported him and witnessed his growth and contributions firsthand. I would highly recommend Amogh to any organization looking for a talented engineer, a trusted teammate, and a genuinely great person to work with. I have no doubt that he will continue to make a positive impact wherever he goes."
+  },
+  {
     "initials": "Ab",
     "name": "Abhishek Pawar",
-    "role": "Principal Data Scientist | Agents, Evaluations and Observability",
-    "meta": "Aug 2026 · Worked on the same team",
-    "quote": "I had a pleasure working with Amogh for development and testing of several AI features. Amogh is great at debugging and would be an asset to any organization."
+    "role": "Principal Data Scientist · Precisely",
+    "meta": "Aug 2026",
+    "quote": "I had a pleasure working with Amogh for development and testing of several AI features. Amogh is great at debugging and would be an asset to any organization"
   },
   {
     "initials": "Ga",
     "name": "Ganesh Hiregoudar",
-    "role": "Engineering Executive · Dell Technologies | Software development & Solutioning | GCC Transformation | AI-Enabled Platforms",
-    "meta": "Oct 2024 · Managed Amogh directly",
+    "role": "Director Software Engineering · Dell Technologies",
+    "meta": "Oct 2024",
     "quote": "Amogh is very humble and always offers to help others. His thinking and development abilities are completely different compared to others. He is one of the guys whom we can trust to get things done. He has an excellent AIML skills which he can leverage and build his research to solve societal challenges. Continue to excel whatever you do Amogh, all the best for your amazing journey of life."
   },
   {
     "initials": "Aj",
     "name": "Ajit Bhilare",
-    "role": "Associate Delivery Manager at 6d Technologies",
-    "meta": "Dec 2022 · Managed Amogh directly",
-    "quote": "Have known Amogh since he was straight out of college and worked with us for a few years, along with being very skilled/talented he is also sincere and hardworking which is a very rare. He has an appetite for learning and a never give up attitude."
+    "role": "Associate Delivery Manager · 6d Technologies",
+    "meta": "Dec 2022",
+    "quote": "Have known Amogh since he was straight out of college and worked with us for a few years, along with being very skilled/talented he is also sincere and hardworking which is a very rare . He has an appetite for learning and a never give up attitude ."
   },
   {
     "initials": "Ni",
     "name": "Niranjan Kumar",
-    "role": "Technical Lead",
+    "role": "Technical Architect · 6D Technologies",
     "meta": "Jan 2022",
     "quote": "Amogh is a hard worker as well as smart worker also because he completed his M.tech in Data science along with his hectic work in 6D which shows he is capable of handling any tough scenario. It is a big achievement to get a deep knowledge in data science and get a job in the same technology with his ongoing office work. All the best for his future."
   },
   {
     "initials": "Vi",
     "name": "Vishal Sharma",
-    "role": "Technical Project Manager at 6D Technology",
-    "meta": "Dec 2021 · Managed Amogh directly",
-    "quote": "Amogh you always been a delightful person in and around the team. You were a great allrounder and an outstanding professional with endless limits and skills. You had been innovative, organized as well as a great team player who always will be remembered for his open ideas and suggestions. You have started your career under us and it gives me immense pleasure to say that you always lead by example for others in the team. We all will miss you and pray that you reach new heights in your career and personal life. All the Best and be in touch!"
+    "role": "Sr. Solution Architect · SIXDEE TELECOM SOLUTIONS SA",
+    "meta": "Dec 2021",
+    "quote": "Amogh you always been a delightful person in and around the team. You were a great allrounder and an outstanding professional with endless limits and skills. You had been innovative, organized as well as a great team player who always will be remembered for his open ideas and suggestions. You have started your carrier under us and it gives me a immense pleasure to say that you always leads by example for others in the team .We all will miss you and pray that you reach to the new height in your carrier and in your personal life. All the Best and be in touch !!!!! :)"
   },
   {
     "initials": "Sh",
     "name": "Shanmugasundaram Akshinathan",
-    "role": "Technical Project Manager at 6D Technologies | Project Management",
+    "role": "Technical Project Manager · 6D Technologies | PMP® ,ITIL v3®",
     "meta": "Dec 2021",
-    "quote": "Amogh is a passionate workaholic guy running towards his goal, always hunting technologies, exposing his innovative ideas and trying to make the system and environment as smartest and enthusiastic to deal with data as specialist, analyst and aiming to become a scientist. Had a chance to work with him for a while, I felt he has potential to cross and break existing technological limits and create new boundaries in all aspects. He is well and good at hands on Database and systems. Wish you good luck. Great people reach great heights! I am sure, we'll cross paths again."
+    "quote": "Amogh is a passionate Workaholic Guy running towards his goal , who always on hunting technologies ,expose his innovative ideas and trying to make system and environment as smartest and enthusiastic to deal with data as specialist ,Analyst and aiming to become scientist. Had chance to work with him for while , I felt he has potential to cross and break existing technological limits and can able to create new boundaries in all aspects . He is well and good at hands on Database and systems . Wish you good luck🤞 Great people ! reach great heights! I am sure ,we'll cross paths again ."
   },
   {
     "initials": "Sa",
     "name": "Sandeep K",
-    "role": "Sandeep",
-    "meta": "Dec 2021 · Senior to Amogh",
+    "role": "Project Lead · SIX DEE TELECOM SOLUTIONS PRIVATE LIMITED",
+    "meta": "Dec 2021",
     "quote": "Amogh is a good team player. He will be an asset to whichever team/company he will be working with. All the best for his future endeavors."
   },
   {
     "initials": "Ri",
     "name": "Rizaldy Azhar",
-    "role": "Telkomsel Indonesia | MBA",
+    "role": "Manager - Mobile Product Strategy and Design · Telkomsel",
     "meta": "Dec 2021",
-    "quote": "Amogh has a great technical & project management knowledge. He can deliver suitable solutions for our use cases in a timely manner. Good luck on your next journey Amogh!"
+    "quote": "Amogh has a great technical & project management knowledge. He can delivers suitable solution for our usecases in a timely manner. Good luck on your next journey Amogh!"
   },
   {
     "initials": "Rh",
     "name": "Rhinocho Fathano Ilham",
-    "role": "byU at Telkomsel",
-    "meta": "Dec 2021 · Amogh's client",
-    "quote": "Amogh was responsive for doing client task/request."
-  },
-  {
-    "initials": "Ma",
-    "name": "Manu John",
-    "role": "AI Developer | Generative AI & Prompt Engineering | Java Spring Boot | AWS Lambda & Serverless | Microservices | React | Docker",
+    "role": "Manager - byU Digital Platform · Telkomsel",
     "meta": "Dec 2021",
-    "quote": "Amogh will be a valuable asset to any company."
+    "quote": "Amogh was responsive for doing client task/request"
   },
   {
     "initials": "Sr",
     "name": "Sreejith Peethambaran",
-    "role": "Assistant Consultant | Linux | CKA | Devops | Azure Cloud | Azure API Management",
-    "meta": "Oct 2021 · Worked on the same team",
-    "quote": "I have worked with Amogh on the same team and project. He is such a talented resource with plenty of skills."
+    "role": "Assistant Consultant · Tata Consultancy Services",
+    "meta": "Oct 2021",
+    "quote": "I have worked with Amogh on same team and project. He is such a talented resource with plenty of skills."
   },
   {
     "initials": "Ta",
     "name": "Tarun Wuyyuru",
-    "role": "AI Architect | GenAI · Agentic AI · LLMOps · Monitoring · Observability · Governance | Building production LLM systems across Azure · AWS · GCP",
-    "meta": "Sep 2021 · Amogh's mentor",
-    "quote": "Amogh is one of the most energetic and disciplined pupils I've ever taught, and he strives to be the best. His drive to solve challenges is one of his most admirable qualities. He has a strong technical understanding of statistics, machine learning, natural language processing, and deep learning. He takes the lead in maintaining a good rapport with the clients and team members. One aspect of him that I appreciate is the way he approaches a problem from various perspectives and goes that extra mile in solving it most efficiently."
-  },
-  {
-    "initials": "Ab",
-    "name": "Abhishek K",
-    "role": "Director",
-    "meta": "Feb 2021 · Worked on the same team",
-    "quote": "Mr. Amogh Babu K A is a very optimistic person, and he has very good communication skills and leadership quality. As a programmer, he has very good logical ideas to implement any given problem in the simplest way. He has good ideologies to make a better society."
+    "role": "AI Architect · Brown Brothers Harriman",
+    "meta": "Sep 2021",
+    "quote": "Amogh is one of the most energetic and disciplined pupils I've ever taught, and he strives to be the best. His drive to solve challenges is one of his most admirable qualities. He has a strong technical understanding of statistics, machine learning, natural language processing, and deep learning. He takes the lead in maintaining a good rapport with the clients and team members. Nonetheless, one aspect of him that I appreciate is the way he approaches the problem from various perspectives and goes for that extra mile in solving a given problem most efficiently."
   },
   {
     "initials": "Dr",
     "name": "Dr. Padma M C",
-    "role": "Professor, Dept of Computer Science, PESCE, Mandya",
-    "meta": "Sep 2020 · Amogh's mentor",
-    "quote": "Mr Amogh Babu K A is a hard working and sincere individual and I believe that he will be successful in accomplishing his goals. With his exceptional organizational skills and ability he perfectly fits in the workplace and quickly adapts himself to the work culture. He also possesses exceptional communication skills and good leadership quality to manage any situation. I strongly recommend Mr Amogh Babu since he has made many intellectual and insightful contributions during his undergraduate studies."
+    "role": "Professor and Dean Research · PES College of Engineering, Mandya - India",
+    "meta": "Sep 2020",
+    "quote": "Mr Amogh Babu K A is a hard working and sincere individual and I believe that he will be successful in accomplishing his goals. With his exceptional organizational skills and ability he perfectly fits in the workplace and quickly adopts himself to the work culture. He also possesses exceptional communication skills and good leadership quality to manage any situation. I strongly recommend Mr Amogh Babu since he has made many intellectual and insightful contributions during his undergraduate studies."
   },
   {
     "initials": "Dr",
     "name": "Dr. Vinay Shivasubramanyan",
-    "role": "Principal at PES College of Engineering, Mandya",
-    "meta": "Aug 2020 · Amogh's mentor",
-    "quote": "I have known Amogh Babu K A as a student in the Department of Computer Science at PES College of Engineering, Mandya. Amogh is keenly interested in his scholastic pursuits and is very hard working. He was very keen at an early stage of engineering to get industry exposure through internships at bitElit Technologies and Siemens Technology and Services. He has acquired various skills including mastery in a couple of programming languages, various software tools and databases. Amogh has good credentials to become a good researcher — his two publications in journals serve as a pointer to his research capabilities. His final year project on biomedical image segmentation using CNN resulted in a publication in an IEEE conference. He deservedly received the Best Student Award in the department. I would rate him in the top 5% of students graduated from this department."
+    "role": "Principal · PES College of Engineering, Mandya",
+    "meta": "Aug 2020",
+    "quote": "I have known Amogh Babu K A as a student in the Department of Computer Science at P E S College of Engineering, Mandya. During this association, I had ample opportunity to assess his professional and personal abilities. Amogh is keenly interested in his scholastic pursuits and is very hard working. His consistent performance in academics stands testimony to this. Amogh was very keen at an early stage of engineering to get industry exposure through internships. He has carried out internship in bitElit TECHNOLOGIES PVT.LTD and SIEMENS TECHNOLOGY AND SERVICES PVT.LTD. He has acquired various skills which includes mastery in couple of programming languages, various software tools and databases. Amogh has good credentials to become a good researcher. As a student he was keen to publish his work as a publication. His two publications in journals serves as a pointer to his research capabilities. His final year project on BIOMEDICAL IMAGE SEGMENTATION USING CNN was well appreciated in the department. It also resulted in a publication in IEEE conference (https://ieeexplore.ieee.org/abstract/document/9104115). Apart from academics, Amogh excels in extra-curricular activities. He has actively taken part in technical forums like IEEE, ISTE and GLUG Groups. He stood second in the Hackathon organised at the institute level. He was at the fore front of the organizing numerous technical workshops in the institute. He has organized and coordinated cultural events like Jnana Cauvery, PESCO and Avighnanothsava. He is a recipient of Best Volunteer Award from IEEE-PESCE. He was also part of the placement team and was instrumental in guiding the juniors in preparing for the campus interviews. I have known him to be an academically strong person throughout. Amogh deservedly received the Best Student Award in the department. This was icing on the cake on his fruitful days as a student in the department where he excelled in many aspects. I would rate him in the Top 5% students among students graduated from this department. Perseverance, sincerity and a thirst for knowledge are the hallmarks of his personality. He is reliable, disciplined and has the capacity to adapt himself to a new and challenging environment."
   },
   {
     "initials": "Na",
     "name": "Nagarathna Gowda",
-    "role": "Asst. Professor at P.E.S College of Engineering",
-    "meta": "Jul 2020 · Managed Amogh directly",
-    "quote": "Amogh Babu is a very dynamic student. A good programmer, a practical student and a good organizer. He was the coordinator of HACKMANIA 1.0, a state level hackathon organized by the department of CS & E, PES College of Engineering, Mandya in 2019. He developed a library management system for the department. Very interested in learning new things. I was his mentor for four years. I wish him all the best."
+    "role": "Asst. Professor · P.E.S College of Engineering",
+    "meta": "Jul 2020",
+    "quote": "Amogh Babu is a very dynamic student. A good programmer, a practical student and a good organizer. He was the coordinator of HACKMANIA 1.0, a state level hackathon organized by the departmen of CS & E , PES College of Engineering, Mandya in 2019. He developed a library management system to the department. Very interested in learning new things. I was his mentor for four years. Currently doing his PGP in Data Science. I wish him all the best ."
   },
   {
     "initials": "Dr",
     "name": "Dr. Sanjay Mohan Kumar",
-    "role": "Specialist Lead - Learning | CIS | ETA Infosys Mysore | Corporate Trainer | DevOps & Cisco Networking",
-    "meta": "Jul 2020 · Managed Amogh directly",
-    "quote": "I am writing in support of Mr. Amogh Babu and his desire to attend Graduate School for the Computer Science program. Amogh is one of those students I highly recommend. As an associate professor, I work with many students who have substantial knowledge of Computer Science. Mr. Amogh has consistently shown such a strong desire to learn the concepts that I simply could not turn down his request. Amogh is an outstanding individual with a strong character, with the ability to produce impressive results in a wide variety of areas. His intelligence is best reflected in the projects he has done on theories of Computer Science — the work clearly shows his ability to deliver a clear, concise, and well-thought presentation. I believe Amogh is destined to be a leader in Computer Science, and is an excellent candidate for your school."
+    "role": "Specialist · Infosys",
+    "meta": "Jul 2020",
+    "quote": "I am writing to you in support of Mr. Amogh Babu and his desire to attend Graduate School for the Computer Science program. Though many students ask me to make this request on their behalf, I only recommend students whom I feel are well-suited for the program of their choice. Mr. Amogh is one of those students and therefore, I highly recommend that he can be given the opportunity to attend your university. As an associate professor of the Computer Science Department at PESCE, I work with many students who have substantial knowledge of Computer Science. Mr. Amogh Babu has consistently shown such a strong desire to learn the concepts of Computer Science that I simply could not turn down his request for a recommendation. I first met Mr. Amogh during the Data Communications course. Amogh is an outstanding individual with a strong character. He has the ability to produce impressive results in a wide variety of areas. Amogh has good motivation from his parents and from within, he has a will to work hard on his subjects. Additionally, he has a very positive attitude and is eager to achieve mastery over Computer Science. Though he has consistently excelled in all areas of his coursework, his intelligence is best reflected in the projects he has done on theories of Computer Science. The work clearly shows his ability to deliver a clear, concise, and well-thought presentation. I believe Amogh is destined to be a leader in Computer Science, and therefore is an excellent candidate for your school. I highly recommend that you consider his application, as he will be a great asset to your program. I'm sure you will find him to be a student whose talents will only grow. If you would like further information, please feel free to contact me."
   }
 ]
