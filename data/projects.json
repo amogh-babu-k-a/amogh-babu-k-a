@@ -1,0 +1,25 @@
+[
+  {
+    "index": "01",
+    "tag": "Pro-bono Consulting",
+    "period": "October 2023 — January 2024",
+    "title": "DRDO Project",
+    "location": "IIT Roorkee, Roorkee, India",
+    "highlights": [
+      "Created a Python-based AI service using FastAPI to accept and process data.",
+      "Implemented a data pipeline utilizing Kafka and Elasticsearch to derive insights.",
+      "Led a team of 12 interns on Android app development."
+    ]
+  },
+  {
+    "index": "02",
+    "tag": "Pro-bono Consulting",
+    "period": "November 2023",
+    "title": "NADO Disability Services",
+    "location": "Dell Technologies, Bangalore, India",
+    "highlights": [
+      "Supported team for data governance in their in-house application.",
+      "Contributed to architectural design ideas for their application and IT infrastructure."
+    ]
+  }
+]
