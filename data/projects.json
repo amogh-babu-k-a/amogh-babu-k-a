@@ -21,5 +21,96 @@
       "Supported team for data governance in their in-house application.",
       "Contributed to architectural design ideas for their application and IT infrastructure."
     ]
+  },
+  {
+    "index": "03",
+    "tag": "Personal Project",
+    "period": "Jun 2020 — Present",
+    "title": "University Level Feedback Management Project",
+    "location": "India",
+    "url": "http://feedback.pessacmandya.ac.in",
+    "highlights": [
+      "Live website: http://feedback.pessacmandya.ac.in"
+    ]
+  },
+  {
+    "index": "04",
+    "tag": "Personal Project",
+    "period": "Apr 2020 — Dec 2020",
+    "title": "Lung and Liver Organ Segmentation and Its Analysis",
+    "location": "India",
+    "highlights": [
+      "A Project Work working under the guidance of a senior data scientist and Upcoming Ph.D Holder"
+    ]
+  },
+  {
+    "index": "05",
+    "tag": "Personal Project",
+    "period": "Apr 2020 — Jul 2020",
+    "title": "Segmentation Analysis on Brain",
+    "location": "India",
+    "highlights": []
+  },
+  {
+    "index": "06",
+    "tag": "Personal Project",
+    "period": "Mar 2020 — May 2020",
+    "title": "A Respiratory Syndrome Visualization based on real time data",
+    "location": "India",
+    "highlights": [
+      "COVID-19 Visualization"
+    ]
+  },
+  {
+    "index": "07",
+    "tag": "Personal Project",
+    "period": "Nov 2019 — Present",
+    "title": "Telkomsel Indonesia",
+    "location": "India",
+    "highlights": []
+  },
+  {
+    "index": "08",
+    "tag": "Personal Project",
+    "period": "Jul 2019 — Aug 2020",
+    "title": "SDP Project",
+    "location": "India",
+    "highlights": []
+  },
+  {
+    "index": "09",
+    "tag": "Personal Project",
+    "period": "Jul 2018 — Mar 2019",
+    "title": "Biomedical Lung Image Segmentation Using CNN",
+    "location": "India",
+    "highlights": [
+      "Segmentation of lung medical images and obtaining the accuracy of the model."
+    ]
+  },
+  {
+    "index": "10",
+    "tag": "Personal Project",
+    "period": "Feb 2018 — May 2018",
+    "title": "Blood Bank and Donor Management System",
+    "location": "India",
+    "highlights": []
+  },
+  {
+    "index": "11",
+    "tag": "Personal Project",
+    "period": "Jun 2017 — Nov 2017",
+    "title": "Library Control Authentication",
+    "location": "Mandya, Karnataka, India",
+    "highlights": [
+      "A contribution project for Dept. library of Dept of CS&E, PESCE, mandya"
+    ]
+  },
+  {
+    "index": "12",
+    "tag": "Personal Project",
+    "period": "Jan 2016 — Apr 2016",
+    "title": "A Bus Reservation System Using C++",
+    "location": "India",
+    "highlights": []
   }
 ]
