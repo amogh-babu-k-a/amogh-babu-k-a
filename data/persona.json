@@ -1,0 +1,213 @@
+{
+  "skills": [
+    {
+      "category": "AI / GenAI-adjacent",
+      "items": "PydanticAI, FastMCP, AI proof-of-concept design & evaluation, Spec-Driven Development (SDD) and Agent-Driven Development (ADD) workflows, AI Agents, AI Evals, Model Context Protocols (MCP)"
+    },
+    {
+      "category": "Backend",
+      "items": "Python (FastAPI, Pydantic), RESTful API, production-grade services"
+    },
+    {
+      "category": "Frontend",
+      "items": "React, component-driven architecture, GenAI-facing UI workflows"
+    },
+    {
+      "category": "Messaging & Streaming",
+      "items": "Temporal, Kafka, event-driven pipelines"
+    },
+    {
+      "category": "Databases",
+      "items": "MySQL, MongoDB — data integration and pipeline design"
+    },
+    {
+      "category": "Cloud & Containers",
+      "items": "AWS, Azure, Kubernetes, Docker, JFrog"
+    },
+    {
+      "category": "DevOps",
+      "items": "GitHub Actions, GitLab CI, Git, automated build/test/deploy pipelines, AI Evaluations Pipelines"
+    },
+    {
+      "category": "LLMOps & Observability",
+      "items": "Datadog, OpenTelemetry (OTel), ELK Stack, Prometheus, Grafana"
+    },
+    {
+      "category": "Auth & Identity",
+      "items": "Okta, Keycloak"
+    },
+    {
+      "category": "Collaboration & Delivery",
+      "items": "Jira, Linear, Agile/Scrum delivery"
+    },
+    {
+      "category": "Self-Directed Learning",
+      "items": "LangChain, DSPy — exploring LLM orchestration frameworks through personal projects"
+    },
+    {
+      "category": "Leadership",
+      "items": "Code reviews, design reviews, cross-functional stakeholder engagement, customer engagements"
+    }
+  ],
+  "education": [
+    {
+      "period": "2023 — Present",
+      "level": "Doctorate",
+      "institution": "Indian Institute of Technology, Roorkee",
+      "detail": "Research scholar pursuing doctoral study.",
+      "current": true
+    },
+    {
+      "period": "2020 — 2022",
+      "level": "Post Graduate",
+      "institution": "Birla Institute of Technology & Science (BITS Pilani)",
+      "detail": "Master's degree in Software Engineering at BITS Pilani, Rajasthan — a comprehensive grounding in software engineering principles, methodologies, and practices."
+    },
+    {
+      "period": "2019 — 2020",
+      "level": "Post Graduate Program (PGP)",
+      "institution": "International School of Engineering (INSOFE) in collaboration with Carnegie Mellon University, Canada",
+      "detail": "PGP in Data Science — intensive program covering data science, machine learning, and analytics in collaboration with Carnegie Mellon University."
+    },
+    {
+      "period": "2015 — 2019",
+      "level": "Undergraduate",
+      "institution": "P.E.S. College of Engineering, Mandya",
+      "detail": "Bachelor of Engineering in Computer Science and Engineering — computer science principles, programming languages, algorithms, and core discipline fundamentals."
+    },
+    {
+      "period": "2013 — 2015",
+      "level": "Intermediate",
+      "institution": "Smt. Kenchamma T. Dasappa PU College",
+      "detail": "I PUC and II PUC."
+    },
+    {
+      "period": "Till 2013",
+      "level": "High School",
+      "institution": "St. Johns English High School",
+      "detail": "8th to 10th standard."
+    },
+    {
+      "period": "Primary",
+      "level": "Primary School",
+      "institution": "St. Thomas English High School",
+      "detail": "Till 7th standard."
+    }
+  ],
+  "awards": [
+    {
+      "year": "2026",
+      "title": "Stellar Performance Award",
+      "org": "Precisely Softwares and Data Pvt. Ltd · 2026"
+    },
+    {
+      "year": "2024",
+      "title": "Outstanding Performance by Dell (Center of Excellence)",
+      "org": "INDIA COE Team, Dell Technologies, Bengaluru · 2024"
+    },
+    {
+      "year": "2023",
+      "title": "Best Performance by Dell (Center of Excellence)",
+      "org": "INDIA COE Team, Dell Technologies, Bengaluru · 2023"
+    },
+    {
+      "year": "2019",
+      "title": "Pratibha Puraskar Award",
+      "org": "Karnataka Arya Vyshya Mahasabha · September 2019"
+    },
+    {
+      "year": "2019",
+      "title": "Best Student Award",
+      "org": "Department of Computer Science & Engineering, PESCE · 2019"
+    },
+    {
+      "year": "2017",
+      "title": "Best Volunteer Award",
+      "org": "IEEE-PESCE · 2016 — 2017"
+    }
+  ],
+  "achievements": [
+    {
+      "rank": "2nd place",
+      "event": "Hackathon — Code & Win",
+      "detail": "P.E.S. College of Engineering, Mandya · April 2018"
+    },
+    {
+      "rank": "2nd place",
+      "event": "South Zone Science Exhibition",
+      "detail": "Mandya"
+    },
+    {
+      "rank": "1st place",
+      "event": "State Level Science Quiz",
+      "detail": "Mandya · November 2014"
+    },
+    {
+      "rank": "2nd place",
+      "event": "State Level Dance Competition",
+      "detail": "Kalaimani Dance School, Mandya"
+    },
+    {
+      "rank": "2nd place",
+      "event": "State Level Inspiring Award",
+      "detail": "Science Exhibition, Mandya · June 2012"
+    }
+  ],
+  "workshops": {
+    "organised": [
+      "State Level Hackathon “HACKMANIA 1.0” — Dept. of CS&E, PESCE, Mandya",
+      "IoT Workshop — Dept. of CS&E, PESCE"
+    ],
+    "participated": [
+      "IoT Workshop — Dept. of CS&E, PESCE",
+      "“A New Emerging Technologies” Workshop — Dept. of CS&E, PESCE",
+      "CloudBull Workshop — Dept. of CS&E, PESCE",
+      "Winter Camp 2019 — FSMK at PESCE, Mandya",
+      "Python Workshop — IEEE-PESCE",
+      "Robotics Workshop — IEEE-PESCE in collaboration with Robokart",
+      "Winter Camp 2018 — FSMK at Rajiv Institute of Technology, Mandya",
+      "SWATAHA-2016 — GLUG-PESCE, Mandya"
+    ],
+    "volunteer": [
+      "CloudBull Workshop — Dept. of CS&E, PESCE"
+    ]
+  },
+  "accomplishments": [
+    {
+      "title": "IEEE Volunteer & Young Professional",
+      "detail": "5-year active volunteer for IEEE; Active Member of IEEE Young Professionals (IEEE Bangalore Section)."
+    },
+    {
+      "title": "Execom Member & Director of Social Activities",
+      "detail": "IEEE-PESCE Chapter (2018–2019)."
+    },
+    {
+      "title": "FSMK & GLUG-PESCE",
+      "detail": "Active member and volunteer at Free Software Movement Karnataka (FSMK) & GLUG-PESCE."
+    },
+    {
+      "title": "Execom Member & Regional Coordinator",
+      "detail": "4-year Execom Member and Regional Coordinator for GLUG (2017–2018)."
+    },
+    {
+      "title": "Developer Student Club (DSC)",
+      "detail": "Execom and Core Member at DSC powered by Google (2017–2018)."
+    },
+    {
+      "title": "College Mega Events",
+      "detail": "Core organizing team for “Jnana Cauvery PESCO 2K18” and “Jnana Cauvery PESCO 2K19”."
+    },
+    {
+      "title": "Internshala Student Partner",
+      "detail": "ISP 9.0 & ISP 15.0 for PESCE Mandya (2017–2019)."
+    },
+    {
+      "title": "Cultural Events",
+      "detail": "Core organizer for “Avighnanothsav 2K17, 2K18, and 2K19”."
+    },
+    {
+      "title": "ISTE & Indian Red Cross",
+      "detail": "Active member of the ISTE Student Chapter and the Indian Red Cross Wing."
+    }
+  ]
+}
