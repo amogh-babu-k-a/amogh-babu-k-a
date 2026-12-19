@@ -2,13 +2,15 @@
   {
     "year": "2026",
     "title": "MalXpert: Data-Driven Self-Learning Model for Android Malware Detection",
-    "status": "In progress · India",
-    "inProgress": true
+    "status": "Registered · India",
+    "inProgress": false,
+    "authors": ["Amogh Babu K A", "Co-Author Name"],
   },
   {
     "year": "2025",
     "title": "Intelligent Android Malware Detection Framework Using Graph Convolutional Networks and Swarm-Based Feature Optimization",
     "status": "Registered · India",
-    "inProgress": false
+    "inProgress": false,
+    "authors": ["Amogh Babu K A", "Co-Author Name"],
   }
 ]
