@@ -210,4 +210,23 @@
       "detail": "Active member of the ISTE Student Chapter and the Indian Red Cross Wing."
     }
   ]
+  "customSections": [
+  {
+    "id": "certifications",
+    "label": "Certifications",
+    "eyebrow": "Credentials",
+    "title": "Certifications & licenses.",
+    "layout": "cards",
+    "items": [
+      {
+        "title": "AWS Certified Solutions Architect",
+        "subtitle": "Amazon Web Services",
+        "meta": "2026",
+        "detail": "Optional short summary.",
+        "url": "https://example.com/credential",
+        "urlLabel": "Verify"
+      }
+    ]
+  }
+]
 }
