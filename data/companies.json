@@ -1,0 +1,85 @@
+[
+  {
+    "period": "October 2026 – Present",
+    "role": "Senior Software Engineer 2",
+    "company": "1wrk by ANSR, Bengaluru, India",
+    "product": null,
+    "current": true,
+    "includeInCount": true,
+    "highlights": [
+      "Joined 1wrk by ANSR in October 2026."
+    ]
+  },
+  {
+    "period": "October 2024 – September 2026",
+    "role": "Senior Software Engineer 2 | R&D - AI Product",
+    "company": "Precisely Software and Data Pvt. Ltd, Bangalore, India",
+    "product": "DI-Suite (Foundation AI)",
+    "current": false,
+    "includeInCount": true,
+    "highlights": [
+      "Led end-to-end ownership of an AI product service — feature definition, solution architecture, and production-ready development — applying Spec-Driven Development (SDD) and Agent-Driven Development (ADD) methodologies.",
+      "Delivered 6 AI POCs, with 5 progressing to production, directly influencing product roadmap and go/no-go decisions.",
+      "Reduced AI DSL execution time by 20 seconds, improving responsiveness of AI-powered product workflows.",
+      "Reduced incident detection time by 70%, from 3 seconds to 900ms, by implementing LLM observability and monitoring across 4 services using Datadog and OpenTelemetry.",
+      "Architected the AI service to support 8+ LLM models across 2 cloud providers (AWS and Azure), enabling flexible model/provider adoption without disruptive architectural changes.",
+      "Developed and evaluated prompts across multiple AI use cases, improving LLM response quality and consistency for production workflows.",
+      "Managed prompt service versioning and release alignment with product cycles while coordinating technical requirements, priorities, and delivery timelines across engineering and product stakeholders."
+    ]
+  },
+  {
+    "period": "December 2021 – September 2024",
+    "role": "Software System Engineer 2 | R&D",
+    "company": "Dell Technologies, Bangalore, India",
+    "product": "Horus AIOPs, SIP, DTIB",
+    "current": false,
+    "includeInCount": true,
+    "highlights": [
+      "Built Python-based frontend and backend applications and integrated third-party tools across 3 R&D product initiatives, supporting scalable product functionality.",
+      "Developed and supported 7+ monitoring dashboards, providing operational visibility for 35+ engineering and stakeholder users.",
+      "Reduced log-detection time to approximately 40 seconds, enabling faster identification of application and system issues through proactive monitoring.",
+      "Improved query-indexing performance by 5%, optimizing data retrieval and system responsiveness for operational workloads.",
+      "Built 5 automated API-flow validation workflows for AIOPs compute validations, reducing reliance on repetitive manual validation and improving consistency of integration testing.",
+      "Conducted operational data analysis and created visualizations that converted system telemetry into decision-ready insights for engineering and product stakeholders.",
+      "Authored technical specifications from cross-functional requirements, translating business and product needs into implementable engineering tasks across the SDLC."
+    ]
+  },
+  {
+    "period": "July 2019 – November 2021",
+    "role": "Implementation Engineer",
+    "company": "6D Technologies, Bangalore, India",
+    "product": "Telkomsel Indonesia (By.U operator)",
+    "current": false,
+    "includeInCount": true,
+    "highlights": [
+      "Devised scalable solutions collaboratively with clients, improving throughput from 30 TPS to 95 TPS and functionality across 4 product modules.",
+      "Built 20+ monitoring dashboards with alerting using Grafana, Pentaho, and MySQL, turning raw telecom data into actionable insight for operations teams.",
+      "Directed production activities and proactively flagged technical risks, keeping operations running smoothly for the client by maintaining system uptime (99.5%)."
+    ]
+  },
+  {
+    "period": "November 2018 – March 2019",
+    "role": "Intern",
+    "company": "Siemens, Bangalore, India",
+    "product": null,
+    "current": false,
+    "includeInCount": true,
+    "highlights": [
+      "Built 6 Grafana dashboards for real-time data visualization of product automation data.",
+      "Developed an Android application in Java to modernize and upgrade an internal web application.",
+      "Contributed to the development of an internal newsletter platform used across product teams."
+    ]
+  },
+  {
+    "period": "2016 — 2018",
+    "role": "Technical Trainer (Part Time)",
+    "company": "BALC Computer Education & IT Information System, Mandya",
+    "product": null,
+    "current": false,
+    "includeInCount": false,
+    "highlights": [
+      "Technical Trainer at BALC Computer Education, Mandya (2017–18).",
+      "Technical Trainer at IT Information System, Mandya (2016–18)."
+    ]
+  }
+]
