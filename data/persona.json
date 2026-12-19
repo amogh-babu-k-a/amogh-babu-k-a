@@ -209,14 +209,5 @@
       "title": "ISTE & Indian Red Cross",
       "detail": "Active member of the ISTE Student Chapter and the Indian Red Cross Wing."
     }
-  ],
-  "certifications": [
-  {
-    "title": "AWS Certified Solutions Architect",
-    "issuer": "Amazon Web Services",
-    "year": "2026",
-    "detail": "Optional short summary.",
-    "url": "https://example.com/credential"
-  }
-]
+  ]
 }
