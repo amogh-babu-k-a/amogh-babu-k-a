@@ -6,19 +6,9 @@
     "id": "11206217",
     "url": "https://ieeexplore.ieee.org/document/11206217",
     "authors": [
-      "Amogh Babu K A"
+      "Amogh Babu K A", "Sateesh Kumar Peddoju"
     ],
-    "description": ""
-  },
-  {
-    "year": "2021",
-    "venue": "Journal/IJRAR/International",
-    "title": "IoT Based Prediction and Analysis of Health Care Heart Monitoring",
-    "id": "—",
-    "authors": [
-      "Amogh Babu K A"
-    ],
-    "description": ""
+    "description": "In today’s technological world, the rapid proliferation of Android malware presents significant security challenges in the mobile ecosystem. Mobile security researchers face mounting challenges from increasingly sophisticated Android malware, highlighting critical limitations in conventional detection methods. While existing approaches struggle to process high-dimensional data and handle imbalanced sample distributions effectively, we address these shortcomings through a framework. By combining bio-inspired optimization techniques with modern graph-based neural architectures, this paper proposes DroidSwarmAI for classification. Using the Drebin and TUANDROMD datasets, our method effectively handles imbalanced data and high-dimensional features. Our experimental implementation incorporates specialized data preparation techniques, including targeted sampling strategies to address class …"
   },
   {
     "year": "2020",
@@ -27,9 +17,9 @@
     "id": "3734201",
     "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3734201",
     "authors": [
-      "Amogh Babu K A"
+      "Manoj Athreya C S", "Mohith Gowda H R", "Amogh Babu K A", "Ravishankar R"
     ],
-    "description": ""
+    "description": "Agriculture stands as the backbone of our Nation, by Contributing 7% of the total Indian Economy. The drivers of agriculture are facing a huge problem in predicting the yield in different varieties of soil. Currently, the use of sophisticated technologies in the field of agriculture is underdeveloped when compared to other sectors over the past few decades. Self-mortality rates of farmers considerably increasing from the past four-five years. This is mainly due to the debt overhead usually caused by low yield. Crops yield decline considerably due to unpredictable weather, environmental changes, and diseases. This can say that agricultural landowners fear to use new technologies and tend to follow the age-old tradition of farming. The sphere of computing with its rigorous learning capabilities is inevitable to find a novel solution for agriculture-related issues. In this paper, this issue is addressed and have come up with an improvised idea to help farmers get a better yield for their crops. Deep learning has been used to predict the yield. This technology is made handy for every farmer to learn and use it effectively via a simple IoT device installed in their fields and a smartphone application. This improvised system has been named as Agriculture Yield Monitor System (AYMS). This has proved to be more efficient and beneficial to farmers."
   },
   {
     "year": "2020",
@@ -38,7 +28,7 @@
     "id": "CS830",
     "url": "https://ieeexplore.ieee.org/abstract/document/9104115",
     "authors": [
-      "Amogh Babu K A"
+      "Amogh Babu K A", "Dr. Vinay S"
     ],
     "description": ""
   },
@@ -49,18 +39,7 @@
     "id": "V8I12201901",
     "url": "https://ijcsmc.com/docs/papers/January2020/V9I1202007.pdf",
     "authors": [
-      "Amogh Babu K A"
-    ],
-    "description": ""
-  },
-  {
-    "year": "2020",
-    "venue": "Journal/IJSREM/International",
-    "title": "Video Stimuli Based Emotion Recognition Using Brain Waves",
-    "id": "2086",
-    "url": "http://ijsrem.com/download/video-stimuli-based-emotion-recognition-using-brain-waves/?wpdmdl=2086&masterkey=5e285d3ca3f8b",
-    "authors": [
-      "Amogh Babu K A"
+      "Abhay V Belagodu", "Amogh Babu K A"
     ],
     "description": ""
   },
@@ -71,7 +50,7 @@
     "id": "FTP692510",
     "url": "https://www.irjet.net/archives/V6/i9/IRJET-V6I9220.pdf",
     "authors": [
-      "Amogh Babu K A"
+      "Amogh Babu K A", "Harshith K S", "Raghavendra Babu T M"
     ],
     "description": ""
   },
@@ -82,7 +61,7 @@
     "id": "FTP692704",
     "url": "https://www.irjet.net/archives/V6/i9/IRJET-V6I9251.pdf",
     "authors": [
-      "Amogh Babu K A"
+      "Amogh Babu K A", "Priyanka K", "Raghavendra Babu T M"
     ],
     "description": ""
   },
@@ -93,7 +72,7 @@
     "id": "IJ81010605",
     "url": "http://www.ijirset.com/upload/2019/october/3_A_SURVEY%20(1).PDF",
     "authors": [
-      "Amogh Babu K A"
+      "Amogh Babu K A", "Abhay V Belagodu"
     ],
     "description": ""
   },
