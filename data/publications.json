@@ -1,5 +1,16 @@
 [
   {
+    "year": 2026,
+    "venue": "Conference/International",
+    "title": "International Conference On The Future Of Medical Education",
+    "id": "Awareness-D-26-00036",
+    "url": "",
+    "authors": [
+      "Aguram Ashwini Reddy, MSc", "Malchalma Harshitha", "Dr. Akshaya Jayaprakash", "Dr. Sandhya Gowthaman", "Amogh Babu K A", "Dr. Chidambar Bhupal"
+    ],
+    "description": ""
+  },
+  {
     "year": "2025",
     "venue": "IEEE Conference/International",
     "title": "DroidSwarmAI: Android Malware Detection using GCN and Bio-Inspired Feature Selection",
