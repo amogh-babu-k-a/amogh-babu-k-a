@@ -11,13 +11,24 @@
     "description": ""
   },
   {
+    "year": "2026",
+    "venue": "IEEE Conference/International",
+    "title": "DroidXAI: Leverage Unified ML-EL Models and data dimensionality for Android Malware Detection",
+    "id": "1571333665",
+    "url": "",
+    "authors": [
+      "Amogh Babu K A", "Dr. Sateesh Kumar Peddoju"
+    ],
+    "description": ""
+  },
+  {
     "year": "2025",
     "venue": "IEEE Conference/International",
     "title": "DroidSwarmAI: Android Malware Detection using GCN and Bio-Inspired Feature Selection",
     "id": "11206217",
     "url": "https://ieeexplore.ieee.org/document/11206217",
     "authors": [
-      "Amogh Babu K A", "Sateesh Kumar Peddoju"
+      "Amogh Babu K A", "Dr. Sateesh Kumar Peddoju"
     ],
     "description": "In today’s technological world, the rapid proliferation of Android malware presents significant security challenges in the mobile ecosystem. Mobile security researchers face mounting challenges from increasingly sophisticated Android malware, highlighting critical limitations in conventional detection methods. While existing approaches struggle to process high-dimensional data and handle imbalanced sample distributions effectively, we address these shortcomings through a framework. By combining bio-inspired optimization techniques with modern graph-based neural architectures, this paper proposes DroidSwarmAI for classification. Using the Drebin and TUANDROMD datasets, our method effectively handles imbalanced data and high-dimensional features. Our experimental implementation incorporates specialized data preparation techniques, including targeted sampling strategies to address class …"
   },
